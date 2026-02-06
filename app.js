@@ -9,6 +9,11 @@ const scrollToUpload = document.getElementById("scrollToUpload");
 
 let selectedFile = null;
 
+if (window.pdfjsLib?.GlobalWorkerOptions) {
+  window.pdfjsLib.GlobalWorkerOptions.workerSrc =
+    "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.2.67/pdf.worker.min.js";
+}
+
 scrollToUpload?.addEventListener("click", () => {
   document.getElementById("uploadSection").scrollIntoView({ behavior: "smooth" });
 });
