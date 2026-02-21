@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Achievers | Turn Your Notes Into Stories</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <a class="brand" href="index.html">
+          <span class="brand-icon" aria-hidden="true">🟠</span>
+          Achievers
+        </a>
+        <div class="nav-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html">About</a>
+          <a href="story.html">Story Output</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <div>
+          <p class="pill">AI Story Generator for Students</p>
+          <h1>Turn Your Notes Into Stories</h1>
+          <p class="subtitle">
+            Upload your study notes in PDF format and let Achievers transform them into an
+            engaging, easy-to-understand story that makes revision feel effortless.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-btn" id="scrollToUpload">Upload Notes (PDF)</button>
+            <button class="ghost-btn" onclick="location.href='about.html'">Learn More</button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="illustration">
+            <div class="illustration-circle"></div>
+            <div class="illustration-stack">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+          <h3>Motivating, student-friendly stories</h3>
+          <p>From textbook points to narrative journeys in seconds.</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="upload-section" id="uploadSection">
+        <div class="section-heading">
+          <h2>Upload Your Notes</h2>
+          <p>Drag and drop a PDF, or click the button to select your file.</p>
+        </div>
+
+        <div class="upload-card" id="dropZone">
+          <div class="upload-icon" aria-hidden="true">📄</div>
+          <h3>Drag &amp; drop your PDF here</h3>
+          <p>We only accept PDF files, up to 10 MB.</p>
+          <label class="primary-btn" for="fileInput">Upload Notes (PDF)</label>
+          <input type="file" id="fileInput" accept="application/pdf" hidden />
+        </div>
+
+        <div class="file-preview" id="filePreview">
+          <div>
+            <h4>Selected File</h4>
+            <p id="fileName">No file selected yet.</p>
+          </div>
+          <span class="file-size" id="fileSize">0 KB</span>
+        </div>
+
+        <div class="upload-actions">
+          <button class="primary-btn" id="generateBtn" disabled>Generate Story</button>
+          <p class="helper-text" id="uploadMessage">Upload a PDF to get started.</p>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="feature-card">
+          <h3>Smart Extraction</h3>
+          <p>We parse your PDFs to capture key ideas, terms, and concepts.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Creative Storytelling</h3>
+          <p>AI turns facts into vivid, easy-to-digest narratives.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Student Friendly</h3>
+          <p>Made for school, college, and competitive exam aspirants.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2024 Achievers. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.2.67/pdf.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
